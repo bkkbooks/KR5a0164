@@ -1,0 +1,89 @@
+canonical_identifier: bkk:krp/KR5a0164/CK-KZ-jye/v1
+canonical_location: https://kanripo.org/bkk/KR5a0164/CK-KZ-jye/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 玄元十子圖
+  date: '2015-08-28 23:39:23.354339'
+  source:
+    repository: kanripo
+    path: KR5a0164
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: CK-KZ-jye
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0164_000-CK-KZ-jye.yaml, hash: 'sha256:08042564be98ccf0dae875d9687537135295c5217f7c758640570178ce719e13'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5a0164_000-CK-KZ-jye.markers.yaml, hash: 'sha256:40ae0313d3dffc054e94e2ae6e14bf867d2eab5aedf445e834d212466497484b'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5a0164_CK-KZ-jye_000-h1
+    span:
+    - body
+    - 0
+    - 255
+  label: 文子
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5a0164_CK-KZ-jye_000-h2
+    span:
+    - body
+    - 255
+    - 449
+  label: 崔瞿子
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5a0164_CK-KZ-jye_000-h3
+    span:
+    - body
+    - 449
+    - 655
+  label: 柏矩子¶¶<md:KR5a0164_HFL_000-009b>
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5a0164_CK-KZ-jye_000-h4
+    span:
+    - body
+    - 655
+    - 779
+  label: 列子¶¶<md:KR5a0164_HFL_000-010b>
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5a0164_CK-KZ-jye_000-h5
+    span:
+    - body
+    - 779
+    - 872
+  label: 士成子
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5a0164_CK-KZ-jye_000-h6
+    span:
+    - body
+    - 872
+    - 1373
+  label: 莊子¶¶¶¶¶¶¶<md:KR5a0164_HFL_000-011b>
+  type: section
+  level: 2
+hash: sha256:450b86a34d18b453bf1c4eedf0d9cb0f79d12eaeefa1a5df1e61718218e1f7b0
